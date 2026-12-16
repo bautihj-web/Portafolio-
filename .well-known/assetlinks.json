@@ -1,1 +1,8 @@
-
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.bautihj_web.twa",
+        "sha256_cert_fingerprints": ["95:5A:FF:27:34:79:78:78:8B:16:8D:E3:17:AE:80:76:85:B5:EB:E8:D9:4A:90:8A:65:4A:65:57:0F:83:7A:A0"]
+      }
+    }]
