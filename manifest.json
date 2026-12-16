@@ -1,0 +1,23 @@
+{
+  "name": "Mi Portfolio",
+  "short_name": "Portfolio",
+  "description": "Portfolio personal de presentación profesional y proyectos de desarrollo de software.",
+  "lang": "es-AR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#0B3B70",
+  "icons": [
+    {
+      "src": "./img/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./img/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
